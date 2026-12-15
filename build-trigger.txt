@@ -1,6 +1,10 @@
-trigger xnu-36: 0295 (newUserClient was missing -- that is why no selector ever ran and SpringBoard saw a 0x0 Wireless display)
-0294 proved the DSI path is real: full frame 30,820 packets / 2,527,200 px, ok=30,820 bad=0, and userspace finally execs SpringBoard. But grep for 'SWEET FB: <proc> sel' in log34b is empty: nobody ever opened the framebuffer. AppleCLCD never overrode newUserClient, so IOServiceOpen() returned kIOReturnUnsupported for every process. IOMobileFramebuffer.framework therefore fell back to a 0x0 0Hz 'Wireless / Main-External' configuration and SpringBoard aborted at 192 s.
-0295: implement AppleCLCD::newUserClient (initWithTask/attach/start, log 'SWEET FB: 0295 client opened by <proc>'). No other behavioural change.
-patch 24,249 B md5 d5e621b0
-build: 0268..0285v2 + 0287v2 + 0295
-utc: 2026-12-15T14:02Z
+trigger xnu-37: 0296 (publish the framebuffer before the DSI bring-up, push frames from the vsync timer)
+log36a settles the ordering question. iBoot Stage 2 2888.271 -> exec SpringBoard 2890.344 (2.1 s) -> SWEET PFIFO done 2937.257 -> AppleCLCD registered 2938.137 (49.9 s). In log34b it was the same shape: the 47 s boot push began at 153.196, SpringBoard exec'd at 192.044 *inside* that push, and the framebuffer only existed at 200.8. So every round since 0291 registered the display ~8-50 s AFTER SpringBoard had already given up and fallen back to the 0x0 Wireless configuration. newUserClient (0295) was necessary but not sufficient: the service was not published yet when userspace looked for it.
+0296 changes three things:
+1. setProperty/registerService moved ahead of the DSI bring-up, so the node exists ~2.5 s into boot instead of ~50 s.
+2. present() drops frames while gSweetPanelUp == 0 so nothing touches the FIFO mid-init.
+3. the pfifoloop hook now only *arms* a frame (sweet_pf_begin); the vsync timer feeds sweetfb_pfifobg packets/s and finish() runs after the last packet, so no presenter ever blocks for 47 s.
+cmdline 32c: sweetfb_push=0 (no inline boot push), pfifoloop=1 pfifon=1 pfifobg=2000, clock=0.
+patch 26,875 B md5 b3b15558
+build: 0268..0285v2 + 0287v2 + 0296
+utc: 2026-12-15T14:44Z
