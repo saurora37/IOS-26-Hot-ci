@@ -1,0 +1,18 @@
+[34;01m[info] [39;49;00mXcode is already installed: /Applications/Xcode_26.6.0.app/Contents/Developer
+[34;01m[info] [39;49;00mUsing Xcode at: /Applications/Xcode_26.6.0.app/Contents/Developer
+[34;01m[info] [39;49;00mUsing Xcode clang: /Applications/Xcode_26.6.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang
+[34;01m[info] [39;49;00mBuilding XNU for macOS 26.5
+[35;01m ⇒ [39;49;00m⬇️ Cloning xnu
+Cloning into '/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu'...
+error: RPC failed; curl 56 Recv failure: Connection reset by peer
+error: 7393 bytes of body are still expected
+fetch-pack: unexpected disconnect while reading sideband packet
+fatal: early EOF
+fatal: fetch-pack: invalid index-pack output
+total 8
+drwxr-xr-x   4 runner  staff  128 Dec 15 11:21 .
+drwxr-xr-x  13 runner  staff  416 Dec 15 11:21 ..
+-rw-r--r--   1 runner  staff  748 Dec 15 11:21 build.log
+-rw-r--r--   1 runner  staff    0 Dec 15 11:21 SHA256SUMS
+ac3486cf64bead9da8b652ba10121b846cd57afcd395e3d38eafa9641ba93d35  out/build.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  out/SHA256SUMS
