@@ -1,4 +1,5 @@
-trigger xnu-32: 0293 non-blocking frame push (v2 -- fixes the absolutetime call that broke build 32)
-0292 measured: arm-once only got 68 s -> 46 s (1.49 ms/pkt), still past the ~71 s watchdog, so boot died again. 0293 moves the packet loop out of panel_init into the vsync thread: begin/batch/finish, 1000 pkts/tick, ~30 s per frame while boot and userspace proceed. Adds SWEET PFMEAS (send vs fill ns over 512 pkts).
-build: 0268..0285v2 + 0287v2 + 0293v2
-utc: 2026-12-15T10:20Z
+trigger xnu-34: 0294 kills the real bottleneck -- our own logging
+0293 measured the DSI work directly: 512 packets send in 788,469 ns (1.5 us/pkt), so a full frame is ~47 ms, NOT 46 s. The 46 s was the 60 PFIFO progress lines (one per 512 pkts) inside the loop. 0294 logs every 8192 packets, pushes the frame in one shot by default (pfifobg=0), and brackets the loop with mach time so the next log states the wall clock outright.
+patch 22,747 B md5 5f139679
+build: 0268..0285v2 + 0287v2 + 0294
+utc: 2026-12-15T11:15Z
