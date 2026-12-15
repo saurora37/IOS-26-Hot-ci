@@ -1,9 +1,8 @@
-trigger xnu-40: 0298-v2 (build fix: forward-declare sweet_wake_log before sweet_pf_finish)
-Same payload as xnu-39, one line added: a forward declaration of sweet_wake_log ahead of sweet_pf_finish(). xnu-39 died in the compiler (bsd/iokit error, no error: line survived in the 60k diag tail) because sweet_pf_finish() calls sweet_wake_log() 50 lines before its definition. Everything else is unchanged:
-- sweetfb_wake=1: 0x28 -> 120 ms -> 0x10 -> 120 ms -> 0x11 -> 200 ms before the normal 22-command init, each step followed by a 0x0A read (BTA) logging rdpm cnt/data, DCS ack counter, INTF1+0xAC (TE) and STATUS.
-- sweetfb_arm=1: after registerService, arm one full frame of paint colour, vsync timer feeds it at 2000 pkts/s (~15 s).
-- paint = 0xFFFF0000, clock=0, pfifoloop=0.
-What we are looking for on the next flash: rdpm cnt going non-zero at any step, and whether the panel holds a red frame after finish.
+trigger xnu-41: 0298-v2 retry (xnu-40 died on a CDN read reset, not a code error)
+xnu-40 log tail: curl: (35) Recv failure: Connection reset by peer, inside 0288a-fetch.sh, so the build never started (12 min run, diag only).
+0288a-fetch.sh now loops up to 8 times with --retry 4 --retry-all-errors --connect-timeout 15 and a 5 s backoff, then still asserts 28,458 bytes.
+Patch unchanged: 0298-v2, 28,458 B md5 df37cf4e; adds a forward declaration of sweet_wake_log before sweet_pf_finish (xnu-39 died in the compiler) on top of 0297.
+What the flash must answer: does rdpm cnt go non-zero at any step of 0x28 -> 0x10 -> 0x11, and does the panel hold the red frame after finish.
 patch 28,458 B md5 df37cf4e
 build: 0268..0285v2 + 0287v2 + 0298v2
-utc: 2026-12-15T16:37Z
+utc: 2026-12-15T16:58Z
