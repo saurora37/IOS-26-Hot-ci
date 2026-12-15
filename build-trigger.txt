@@ -1,5 +1,5 @@
-trigger xnu-34: 0294 kills the real bottleneck -- our own logging
+trigger xnu-35: 0294 (retry -- xnu-34 died on a runner-side git clone reset, no code error)
 0293 measured the DSI work directly: 512 packets send in 788,469 ns (1.5 us/pkt), so a full frame is ~47 ms, NOT 46 s. The 46 s was the 60 PFIFO progress lines (one per 512 pkts) inside the loop. 0294 logs every 8192 packets, pushes the frame in one shot by default (pfifobg=0), and brackets the loop with mach time so the next log states the wall clock outright.
 patch 22,747 B md5 5f139679
 build: 0268..0285v2 + 0287v2 + 0294
-utc: 2026-12-15T11:15Z
+utc: 2026-12-15T11:41Z
