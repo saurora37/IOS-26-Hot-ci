@@ -1,7 +1,10 @@
-trigger xnu-38: 0297 (hardware first, then register -- publishing before bring-up hard-locks the SoC)
-0296 did exactly what it said: 0296 registered early printed at +0.06 s, i.e. 2.0 s BEFORE exec SpringBoard. But the SoC hard-locked 150 ms after that, inside sweet_dsi_reinit: log37a has 'SWEET DSI REINIT: enter 1080x2340 stride 4352' and never reaches 'pll status 51' (which took 149 ms in log36a). ABL WDT took the machine back to fastboot after 54 s. Conclusion: a published IOKit node gets its clocks owned by power management while the driver is still handing the DSI/DISPCC clocks over, so early publication is not viable.
-0297 keeps the ordering fix without the hazard: the 47 s boot push is gone (sweetfb_push=0), so bring-up costs ~200 ms and registerService lands at ~+2.3 s instead of +50 s, still well ahead of SpringBoard's display setup. Also measures the FIFO chunk at bring-up (sweet_pf_probe_chunk) because sweet_push_boot no longer runs and present() would otherwise never arm a frame.
-Kept from 0296: gSweetPanelUp gate in present(), arm-only pfifoloop fed by the vsync timer.
-patch 26,405 B md5 afd9a8bb
-build: 0268..0285v2 + 0287v2 + 0297
-utc: 2026-12-15T15:26Z
+trigger xnu-39: 0298 (wake sequence with real MIPI delays, RDPM probe after every step, one solid colour frame pushed and held)
+This round is about the receiver, not the sender. 0298 replaces 0297 (xnu-38 cancelled on purpose, 0298 contains all of it) and adds:
+- sweetfb_wake=1: 0x28 -> 120 ms -> 0x10 -> 120 ms -> 0x11 -> 200 ms before the normal 22-command init, each step followed by a 0x0A read (BTA) that logs rdpm cnt/data, the DCS ack counter, INTF1+0xAC (TE) and STATUS.
+- sweetfb_arm=1: after registerService, arm one full frame of the painted colour and let the vsync timer feed it at sweetfb_pfifobg=2000 pkts/s (~15 s), so a solid frame lands in GRAM without blocking start().
+- sweet_wake_log runs again after finish()'s 0x29, i.e. after a full frame has supposedly been written.
+- paint = 0xFFFF0000 (solid red), clock=0, pfifoloop=0 so nothing overwrites it.
+Two corrections to the 'pll=0 means clock off' reading: the watch line's pll= is PLL_COMMON_STATUS_ONE, and the same line carries pll1b0=00000051 (locked, via 0x1B0); and TE is a pulse that only exists after 0x35 TEON, which our init never sends, so a sampled tear=0 is not evidence of sleep. RDPM cnt is the real receiver-side gate and 0298 spells it out after every step.
+patch 28,410 B md5 c491cdcf
+build: 0268..0285v2 + 0287v2 + 0298
+utc: 2026-12-15T15:52Z
