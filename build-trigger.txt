@@ -1,8 +1,1 @@
-trigger xnu-41: 0298-v2 retry (xnu-40 died on a CDN read reset, not a code error)
-xnu-40 log tail: curl: (35) Recv failure: Connection reset by peer, inside 0288a-fetch.sh, so the build never started (12 min run, diag only).
-0288a-fetch.sh now loops up to 8 times with --retry 4 --retry-all-errors --connect-timeout 15 and a 5 s backoff, then still asserts 28,458 bytes.
-Patch unchanged: 0298-v2, 28,458 B md5 df37cf4e; adds a forward declaration of sweet_wake_log before sweet_pf_finish (xnu-39 died in the compiler) on top of 0297.
-What the flash must answer: does rdpm cnt go non-zero at any step of 0x28 -> 0x10 -> 0x11, and does the panel hold the red frame after finish.
-patch 28,458 B md5 df37cf4e
-build: 0268..0285v2 + 0287v2 + 0298v2
-utc: 2026-12-15T16:58Z
+trigger xnu-42 (0299, power rails + vendor 31-cmd init table)
