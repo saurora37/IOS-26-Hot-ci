@@ -1,10 +1,7 @@
-trigger xnu-37: 0296 (publish the framebuffer before the DSI bring-up, push frames from the vsync timer)
-log36a settles the ordering question. iBoot Stage 2 2888.271 -> exec SpringBoard 2890.344 (2.1 s) -> SWEET PFIFO done 2937.257 -> AppleCLCD registered 2938.137 (49.9 s). In log34b it was the same shape: the 47 s boot push began at 153.196, SpringBoard exec'd at 192.044 *inside* that push, and the framebuffer only existed at 200.8. So every round since 0291 registered the display ~8-50 s AFTER SpringBoard had already given up and fallen back to the 0x0 Wireless configuration. newUserClient (0295) was necessary but not sufficient: the service was not published yet when userspace looked for it.
-0296 changes three things:
-1. setProperty/registerService moved ahead of the DSI bring-up, so the node exists ~2.5 s into boot instead of ~50 s.
-2. present() drops frames while gSweetPanelUp == 0 so nothing touches the FIFO mid-init.
-3. the pfifoloop hook now only *arms* a frame (sweet_pf_begin); the vsync timer feeds sweetfb_pfifobg packets/s and finish() runs after the last packet, so no presenter ever blocks for 47 s.
-cmdline 32c: sweetfb_push=0 (no inline boot push), pfifoloop=1 pfifon=1 pfifobg=2000, clock=0.
-patch 26,875 B md5 b3b15558
-build: 0268..0285v2 + 0287v2 + 0296
-utc: 2026-12-15T14:44Z
+trigger xnu-38: 0297 (hardware first, then register -- publishing before bring-up hard-locks the SoC)
+0296 did exactly what it said: 0296 registered early printed at +0.06 s, i.e. 2.0 s BEFORE exec SpringBoard. But the SoC hard-locked 150 ms after that, inside sweet_dsi_reinit: log37a has 'SWEET DSI REINIT: enter 1080x2340 stride 4352' and never reaches 'pll status 51' (which took 149 ms in log36a). ABL WDT took the machine back to fastboot after 54 s. Conclusion: a published IOKit node gets its clocks owned by power management while the driver is still handing the DSI/DISPCC clocks over, so early publication is not viable.
+0297 keeps the ordering fix without the hazard: the 47 s boot push is gone (sweetfb_push=0), so bring-up costs ~200 ms and registerService lands at ~+2.3 s instead of +50 s, still well ahead of SpringBoard's display setup. Also measures the FIFO chunk at bring-up (sweet_pf_probe_chunk) because sweet_push_boot no longer runs and present() would otherwise never arm a frame.
+Kept from 0296: gSweetPanelUp gate in present(), arm-only pfifoloop fed by the vsync timer.
+patch 26,405 B md5 afd9a8bb
+build: 0268..0285v2 + 0287v2 + 0297
+utc: 2026-12-15T15:26Z
