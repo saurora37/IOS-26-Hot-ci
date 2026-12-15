@@ -1,10 +1,9 @@
-trigger xnu-39: 0298 (wake sequence with real MIPI delays, RDPM probe after every step, one solid colour frame pushed and held)
-This round is about the receiver, not the sender. 0298 replaces 0297 (xnu-38 cancelled on purpose, 0298 contains all of it) and adds:
-- sweetfb_wake=1: 0x28 -> 120 ms -> 0x10 -> 120 ms -> 0x11 -> 200 ms before the normal 22-command init, each step followed by a 0x0A read (BTA) that logs rdpm cnt/data, the DCS ack counter, INTF1+0xAC (TE) and STATUS.
-- sweetfb_arm=1: after registerService, arm one full frame of the painted colour and let the vsync timer feed it at sweetfb_pfifobg=2000 pkts/s (~15 s), so a solid frame lands in GRAM without blocking start().
-- sweet_wake_log runs again after finish()'s 0x29, i.e. after a full frame has supposedly been written.
-- paint = 0xFFFF0000 (solid red), clock=0, pfifoloop=0 so nothing overwrites it.
-Two corrections to the 'pll=0 means clock off' reading: the watch line's pll= is PLL_COMMON_STATUS_ONE, and the same line carries pll1b0=00000051 (locked, via 0x1B0); and TE is a pulse that only exists after 0x35 TEON, which our init never sends, so a sampled tear=0 is not evidence of sleep. RDPM cnt is the real receiver-side gate and 0298 spells it out after every step.
-patch 28,410 B md5 c491cdcf
-build: 0268..0285v2 + 0287v2 + 0298
-utc: 2026-12-15T15:52Z
+trigger xnu-40: 0298-v2 (build fix: forward-declare sweet_wake_log before sweet_pf_finish)
+Same payload as xnu-39, one line added: a forward declaration of sweet_wake_log ahead of sweet_pf_finish(). xnu-39 died in the compiler (bsd/iokit error, no error: line survived in the 60k diag tail) because sweet_pf_finish() calls sweet_wake_log() 50 lines before its definition. Everything else is unchanged:
+- sweetfb_wake=1: 0x28 -> 120 ms -> 0x10 -> 120 ms -> 0x11 -> 200 ms before the normal 22-command init, each step followed by a 0x0A read (BTA) logging rdpm cnt/data, DCS ack counter, INTF1+0xAC (TE) and STATUS.
+- sweetfb_arm=1: after registerService, arm one full frame of paint colour, vsync timer feeds it at 2000 pkts/s (~15 s).
+- paint = 0xFFFF0000, clock=0, pfifoloop=0.
+What we are looking for on the next flash: rdpm cnt going non-zero at any step, and whether the panel holds a red frame after finish.
+patch 28,458 B md5 df37cf4e
+build: 0268..0285v2 + 0287v2 + 0298v2
+utc: 2026-12-15T16:37Z
