@@ -1,1 +1,1 @@
-trigger xnu-48 (0302-v1: g6 per-instruction marks + sweetfb_g6mode switch)
+trigger xnu-49 (0303-v1: TLMM tile addressing fix - gpio6=0x03D06000, gpio99=0x03D63000, out_bit=1)
