@@ -1,1 +1,1 @@
-trigger xnu-50 (0304-v1: LCDB MODULE_RDY 0x45 bit7 before MODULE_EN 0x46 bit7 + readbacks)
+trigger xnu-51 (0305-v1: SPMI write-path diagnostics - MAP/owner dump, raw status, channel MMIO write probe)
