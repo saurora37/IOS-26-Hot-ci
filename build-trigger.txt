@@ -1,1 +1,1 @@
-trigger xnu-49 (0303-v1: TLMM tile addressing fix - gpio6=0x03D06000, gpio99=0x03D63000, out_bit=1)
+trigger xnu-50 (0304-v1: LCDB MODULE_RDY 0x45 bit7 before MODULE_EN 0x46 bit7 + readbacks)
