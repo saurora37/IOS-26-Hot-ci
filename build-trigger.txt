@@ -1,1 +1,1 @@
-trigger xnu-55 (0308-v1: on-command in dsi_lp_mode (BIT26) + DCS_READ 0x06 short packet)
+trigger xnu-56 (0309-v1: SET_MAXIMUM_RETURN_PACKET_SIZE 0x37 short packet before DCS read)
