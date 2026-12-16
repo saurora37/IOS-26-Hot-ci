@@ -1,1 +1,1 @@
-trigger xnu-47 (0301-v1, download-only fetch restored)
+trigger xnu-48 (0302-v1: g6 per-instruction marks + sweetfb_g6mode switch)
