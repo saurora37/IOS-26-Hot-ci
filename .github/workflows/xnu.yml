@@ -215,7 +215,24 @@ jobs:
           API: ${{ github.api_url }}
         run: |
           set -x
-          { tail -c 60000 dxb/build.log 2>/dev/null || echo "no build.log"; } > diag.log
+          {
+            echo "=== DIAG MODE 0311b ==="
+            if [ -f dxb/build.log ]; then
+              echo "=== ERROR LINES ==="
+              grep -nE "error:|fatal error|ld: |Undefined symbols|duplicate symbol|is not a valid|No such file|make.*\\*\\*\\*" dxb/build.log | tail -120 | cut -c1-400 || true
+              echo "=== LAST ERROR CONTEXT ==="
+              L=$(grep -nE "error:|fatal error|ld: |Undefined symbols|duplicate symbol" dxb/build.log | tail -1 | cut -d: -f1 || true)
+              if [ -n "$L" ]; then
+                S=$((L-8)); [ "$S" -lt 1 ] && S=1
+                E=$((L+20))
+                sed -n "${S},${E}p" dxb/build.log | cut -c1-500 || true
+              fi
+              echo "=== TAIL 25000 ==="
+              tail -c 25000 dxb/build.log || true
+            else
+              echo "no build.log"
+            fi
+          } > diag.log
           { ls -la out 2>/dev/null; shasum -a 256 out/* 2>/dev/null; } >> diag.log
           B64=$(base64 < diag.log | tr -d '\n')
           jq -n --arg m "ci diag ${GITHUB_RUN_NUMBER} [skip ci]" --arg c "$B64" \
