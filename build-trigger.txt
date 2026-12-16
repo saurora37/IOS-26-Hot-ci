@@ -1,1 +1,1 @@
-trigger xnu-46 (0301-v1, fetch cwd fixed)
+trigger xnu-47 (0301-v1, download-only fetch restored)
