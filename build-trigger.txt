@@ -1,1 +1,1 @@
-trigger xnu-51 (0305-v1: SPMI write-path diagnostics - MAP/owner dump, raw status, channel MMIO write probe)
+trigger xnu-52 (0306-v1: vote ldoc3 vdda-1p2 1.2V + ldoa5 vdda-0p9 0.9V on the DSI rails; dump all cmd-db resource names)
