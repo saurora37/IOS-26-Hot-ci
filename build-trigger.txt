@@ -1,1 +1,1 @@
-trigger xnu-44 (0300-v1, spmi write + lcdb)
+trigger xnu-45 (0301-v1, pwr step markers + tlmm fix + rpmh retry)
