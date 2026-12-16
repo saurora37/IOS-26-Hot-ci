@@ -1,1 +1,1 @@
-trigger xnu-57 (0310-v1: raw no-retry HS/LP read probes 0A + B7, RDBK dump)
+trigger xnu-58 (0311-v1: MSW FIFO header byte swap, batched maxreturn+read, tx_retry no reset)
