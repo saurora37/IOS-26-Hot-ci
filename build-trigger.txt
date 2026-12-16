@@ -1,1 +1,1 @@
-trigger xnu-52 (0306-v1: vote ldoc3 vdda-1p2 1.2V + ldoa5 vdda-0p9 0.9V on the DSI rails; dump all cmd-db resource names)
+trigger xnu-53 (0307-v1: ldoa5 880 mV fixed (900 timed out), ARC mmcx.lvl vote (aux dumped, hlvl from vlvl=65), verbose rpmh logs)
