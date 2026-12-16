@@ -1,1 +1,1 @@
-trigger xnu-54 (0307-v1 retry: run 53 hosted runner lost communication, same patch)
+trigger xnu-55 (0308-v1: on-command in dsi_lp_mode (BIT26) + DCS_READ 0x06 short packet)
