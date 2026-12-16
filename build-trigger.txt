@@ -1,1 +1,1 @@
-trigger xnu-42 (0299, power rails + vendor 31-cmd init table)
+trigger xnu-43 (0299-v2, extern C fix)
