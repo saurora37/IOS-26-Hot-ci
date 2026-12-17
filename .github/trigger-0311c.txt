@@ -1,1 +1,1 @@
-0315 DSI one-shot rearm: ctrl_init before every FIFO/pixel packet + push=1 trigger 2026-12-17T06:00Z
+0316 HS PSEQ retry + per-packet ladder retry (8x) + aligned fast path + quiet TXCHK trigger 2026-12-17T07:12Z
