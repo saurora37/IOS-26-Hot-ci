@@ -1,1 +1,1 @@
-0314 DSI recovery ladder: bare resend / 0x008=3 / 0x008=FFFFFFFF / reinit / HS / latewait trigger 2026-12-17T05:13Z
+0315 DSI one-shot rearm: ctrl_init before every FIFO/pixel packet + push=1 trigger 2026-12-17T06:00Z
