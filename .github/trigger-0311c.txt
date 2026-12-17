@@ -1,1 +1,1 @@
-0319 cumulative patch dev0317+0318+0319: mode99 INTF1 timing engine one-shot at count 180 after DSI settles idle; F99 sampler 180..1320 2026-12-17T16:04Z
+0319 fix1: escape newline in M99 pre IOLog (run 71 compile error); retrigger run 72 2026-12-17T16:35Z
