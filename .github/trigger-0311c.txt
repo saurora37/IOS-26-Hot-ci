@@ -1,1 +1,1 @@
-0319 fix1: escape newline in M99 pre IOLog (run 71 compile error); retrigger run 72 2026-12-17T16:35Z
+0320 mode89: INTF1 full timing+tearcheck staged A@180 B@480; trigger 2026-12-17T17:33Z
