@@ -1,1 +1,1 @@
-0316 HS PSEQ retry + per-packet ladder retry (8x) + aligned fast path + quiet TXCHK trigger 2026-12-17T07:12Z
+0317 no INTF1 0x284/0x2B4 writes (hand panel to ABL autorefresh), no WW test, no magenta paint trigger 2026-12-17T11:00Z
