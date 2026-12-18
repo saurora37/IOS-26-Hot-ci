@@ -1,1 +1,1 @@
-trigger xnu-76 (0325: raphael goodix touch driver + SweetHID sweetpanelh=2340)
+trigger xnu-77 (0326: GPU present blits the layer rects for raphael 1080x2340, runtime panel size)
