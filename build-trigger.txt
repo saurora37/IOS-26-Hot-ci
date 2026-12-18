@@ -1,1 +1,1 @@
-trigger xnu-77 (0326: GPU present blits the layer rects for raphael 1080x2340, runtime panel size)
+trigger xnu-77 (0326: GPU present blits the layer rects for raphael 1080x2340, runtime panel size) retry
