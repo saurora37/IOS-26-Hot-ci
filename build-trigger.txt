@@ -1,1 +1,1 @@
-trigger xnu-77 (0326: GPU present blits the layer rects for raphael 1080x2340, runtime panel size) retry
+trigger xnu-79 (0327: host_info reports CPU_SUBTYPE_ARM64E to userspace -> MobileGestalt arm64e capability ok; + 0326 GPU rect present)
