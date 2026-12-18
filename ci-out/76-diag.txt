@@ -1,0 +1,274 @@
+=== DIAG MODE 0311d ===
+=== ERROR LINES ===
+57318:wild: __ZN17IONVRAMController*, __ZN17IONVRAMControllernwEm
+57319:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert10createNubsEP9IOServiceP10OSIterator
+57320:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert10gMetaClassE
+57321:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert10superClassE
+57322:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert10writeXPRAMEyPhy
+57323:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert11haltRestartEj
+57324:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert12getModelNameEPci
+57325:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert13getTargetNameEPci
+57326:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert13savePanicInfoEPhy
+57327:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert14getMachineNameEPci
+57328:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert14getProductNameEPci
+57329:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert15getNubResourcesEP9IOService
+57330:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert15processTopLevelEP15IORegistryEntry
+57331:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert17readNVRAMPropertyEP15IORegistryEntryPPK8OSSymbolPP6OSData
+57332:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert17readNVRAMPropertyEP15IORegistryEntryR11OSSharedPtrIK8OSSymbolERS2_I6OSDataE
+57333:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert18getNVRAMPartitionsEv
+57334:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert18readNVRAMPartitionEPK8OSSymbolyPhy
+57335:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert18writeNVRAMPropertyEP15IORegistryEntryPK8OSSymbolP6OSData
+57336:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert19writeNVRAMPartitionEPK8OSSymbolyPhy
+57337:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert23registerNVRAMControllerEP17IONVRAMController
+57338:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert28_RESERVEDIODTPlatformExpert0Ev
+57339:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert28_RESERVEDIODTPlatformExpert1Ev
+57340:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert28_RESERVEDIODTPlatformExpert2Ev
+57341:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert28_RESERVEDIODTPlatformExpert3Ev
+57342:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert28_RESERVEDIODTPlatformExpert4Ev
+57343:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert28_RESERVEDIODTPlatformExpert5Ev
+57344:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert28_RESERVEDIODTPlatformExpert6Ev
+57345:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert28_RESERVEDIODTPlatformExpert7Ev
+57346:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert30createSystemSerialNumberStringEP6OSData
+57347:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert5probeEP9IOServicePi
+57348:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert9MetaClassC1Ev
+57349:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert9MetaClassC2Ev
+57350:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert9configureEP9IOService
+57351:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert9createNubEP15IORegistryEntry
+57352:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert9metaClassE
+57353:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpert9readXPRAMEyPhy
+57354:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpertC2EPK11OSMetaClass
+57355:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpertD0Ev
+57356:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpertD1Ev
+57357:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpertD2Ev
+57358:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpertdlEPvm
+57359:wild: __ZN18IODTPlatformExpert*, __ZN18IODTPlatformExpertnwEm
+57360:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController10gMetaClassE
+57361:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController10superClassE
+57362:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController14causeInterruptEP9IOServicei
+57363:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController15enableInterruptEP9IOServicei
+57364:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController15handleInterruptEPvP9IOServicei
+57365:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController16disableInterruptEP9IOServicei
+57366:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController16getInterruptTypeEP9IOServiceiPi
+57367:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController17registerInterruptEP9IOServiceiPvPFvS2_S2_S2_iES2_
+57368:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController18enableCPUInterruptEP5IOCPU
+57369:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController25setCPUInterruptPropertiesEP9IOService
+57370:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController26initCPUInterruptControllerEi
+57371:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController26initCPUInterruptControllerEii
+57372:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController30registerCPUInterruptControllerEv
+57373:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController34_RESERVEDIOCPUInterruptController1Ev
+57374:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController34_RESERVEDIOCPUInterruptController2Ev
+57375:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController34_RESERVEDIOCPUInterruptController3Ev
+57376:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController34_RESERVEDIOCPUInterruptController4Ev
+57377:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController34_RESERVEDIOCPUInterruptController5Ev
+57378:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController9MetaClassC1Ev
+57379:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController9MetaClassC2Ev
+57380:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptController9metaClassE
+57381:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptControllerC1EPK11OSMetaClass
+57382:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptControllerC1Ev
+57383:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptControllerC2EPK11OSMetaClass
+57384:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptControllerC2Ev
+57385:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptControllerD0Ev
+57386:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptControllerD1Ev
+57387:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptControllerD2Ev
+57388:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptControllerdlEPvm
+57389:wild: __ZN24IOCPUInterruptController*, __ZN24IOCPUInterruptControllernwEm
+57390:wild: __ZN5IOCPU*, __ZN5IOCPU10gMetaClassE
+57391:wild: __ZN5IOCPU*, __ZN5IOCPU10superClassE
+57392:wild: __ZN5IOCPU*, __ZN5IOCPU11getCPUGroupEv
+57393:wild: __ZN5IOCPU*, __ZN5IOCPU11getCPUStateEv
+57394:wild: __ZN5IOCPU*, __ZN5IOCPU11setCPUStateEj
+57395:wild: __ZN5IOCPU*, __ZN5IOCPU11setPropertyEPK8OSSymbolP8OSObject
+57396:wild: __ZN5IOCPU*, __ZN5IOCPU12getCPUNumberEv
+57397:wild: __ZN5IOCPU*, __ZN5IOCPU12setCPUNumberEj
+57398:wild: __ZN5IOCPU*, __ZN5IOCPU13setPropertiesEP8OSObject
+57399:wild: __ZN5IOCPU*, __ZN5IOCPU15_RESERVEDIOCPU0Ev
+57400:wild: __ZN5IOCPU*, __ZN5IOCPU15_RESERVEDIOCPU1Ev
+57401:wild: __ZN5IOCPU*, __ZN5IOCPU15_RESERVEDIOCPU2Ev
+57402:wild: __ZN5IOCPU*, __ZN5IOCPU15_RESERVEDIOCPU3Ev
+57403:wild: __ZN5IOCPU*, __ZN5IOCPU15_RESERVEDIOCPU4Ev
+57404:wild: __ZN5IOCPU*, __ZN5IOCPU15_RESERVEDIOCPU5Ev
+57405:wild: __ZN5IOCPU*, __ZN5IOCPU15_RESERVEDIOCPU6Ev
+57406:wild: __ZN5IOCPU*, __ZN5IOCPU15_RESERVEDIOCPU7Ev
+57407:wild: __ZN5IOCPU*, __ZN5IOCPU15getCPUGroupSizeEv
+57408:wild: __ZN5IOCPU*, __ZN5IOCPU15signalCPUCancelEPS_
+57409:wild: __ZN5IOCPU*, __ZN5IOCPU16getMachProcessorEv
+57410:wild: __ZN5IOCPU*, __ZN5IOCPU17enableCPUTimeBaseEb
+57411:wild: __ZN5IOCPU*, __ZN5IOCPU17signalCPUDeferredEPS_
+57412:wild: __ZN5IOCPU*, __ZN5IOCPU5startEP9IOService
+57413:wild: __ZN5IOCPU*, __ZN5IOCPU6detachEP9IOService
+57414:wild: __ZN5IOCPU*, __ZN5IOCPU9MetaClassC1Ev
+57415:wild: __ZN5IOCPU*, __ZN5IOCPU9MetaClassC2Ev
+57416:wild: __ZN5IOCPU*, __ZN5IOCPU9metaClassE
+57417:wild: __ZN5IOCPU*, __ZN5IOCPU9signalCPUEPS_
+57418:wild: __ZN5IOCPU*, __ZN5IOCPUC2EPK11OSMetaClass
+57419:wild: __ZN5IOCPU*, __ZN5IOCPUD0Ev
+57420:wild: __ZN5IOCPU*, __ZN5IOCPUD1Ev
+57421:wild: __ZN5IOCPU*, __ZN5IOCPUD2Ev
+57422:wild: __ZN5IOCPU*, __ZN5IOCPUdlEPvm
+57423:wild: __ZN5IOCPU*, __ZN5IOCPUnwEm
+57424:wild: __ZNK16IOPlatformExpert*, __ZNK16IOPlatformExpert12getMetaClassEv
+57425:wild: __ZNK16IOPlatformExpert*, __ZNK16IOPlatformExpert14compareNubNameEPK9IOServiceP8OSStringPS4_
+57426:wild: __ZNK16IOPlatformExpert*, __ZNK16IOPlatformExpert14compareNubNameEPK9IOServiceP8OSStringR11OSSharedPtrIS3_E
+57427:wild: __ZNK16IOPlatformExpert*, __ZNK16IOPlatformExpert9MetaClass5allocEv
+57428:wild: __ZNK18IODTPlatformExpert*, __ZNK18IODTPlatformExpert12getMetaClassEv
+57429:wild: __ZNK18IODTPlatformExpert*, __ZNK18IODTPlatformExpert14compareNubNameEPK9IOServiceP8OSStringPS4_
+57430:wild: __ZNK18IODTPlatformExpert*, __ZNK18IODTPlatformExpert9MetaClass5allocEv
+57431:wild: __ZNK24IOCPUInterruptController*, __ZNK24IOCPUInterruptController12getMetaClassEv
+57432:wild: __ZNK24IOCPUInterruptController*, __ZNK24IOCPUInterruptController9MetaClass5allocEv
+57433:wild: __ZNK5IOCPU*, __ZNK5IOCPU11getPropertyEPK8OSSymbol
+57434:wild: __ZNK5IOCPU*, __ZNK5IOCPU12getMetaClassEv
+57435:wild: __ZNK5IOCPU*, __ZNK5IOCPU19serializePropertiesEP11OSSerialize
+57436:wild: __ZNK5IOCPU*, __ZNK5IOCPU9MetaClass5allocEv
+57673:Note: ./sdpydir/sysregdoc/AArch64-esr_el1.xml.unifdef.8152.xml is not a valid python file. Skipping.
+=== LAST ERROR CONTEXT ===
+wild: __ZNK18IODTPlatformExpert*, __ZNK18IODTPlatformExpert12getMetaClassEv
+wild: __ZNK18IODTPlatformExpert*, __ZNK18IODTPlatformExpert14compareNubNameEPK9IOServiceP8OSStringPS4_
+wild: __ZNK18IODTPlatformExpert*, __ZNK18IODTPlatformExpert9MetaClass5allocEv
+wild: __ZNK24IOCPUInterruptController*, __ZNK24IOCPUInterruptController12getMetaClassEv
+wild: __ZNK24IOCPUInterruptController*, __ZNK24IOCPUInterruptController9MetaClass5allocEv
+wild: __ZNK5IOCPU*, __ZNK5IOCPU11getPropertyEPK8OSSymbol
+wild: __ZNK5IOCPU*, __ZNK5IOCPU12getMetaClassEv
+wild: __ZNK5IOCPU*, __ZNK5IOCPU19serializePropertiesEP11OSSerialize
+wild: __ZNK5IOCPU*, __ZNK5IOCPU9MetaClass5allocEv
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/unifdef -t -DXNU_PLATFORM_MacOSX  -UXNU_PLATFORM_DriverKit -UXNU_PLATFORM_ExclaveKit -UXNU_PLATFORM_ExclaveCore -UXNU_PLATFORM_iPhoneSimulator -UXNU_PLATFORM_iPhoneNanoSimulator -UXNU_PLATFORM_tvSimulator -UXNU_PLATFORM_AppleTVSimulator -UXNU_PLATFORM_WatchSimulator -UXNU_PLATFORM_XRSimulator -UXNU_PLATFORM_iPhoneOS -UXNU_PLATFORM_iPhoneOSNano -UXNU_PLATFORM_tvOS -UXNU_PLATFORM_AppleTVOS -UXNU_PLATFORM_Wa
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/san
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/kernel.development.sweet.dSYM/Contents/Resources/Python/lldbmacros/ ./pydir/
+make -C /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/san -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/ RELATIVE_SOURCE_PATH=./san TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/. OB
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/unifdef -t -DXNU_PLATFORM_MacOSX  -UXNU_PLATFORM_DriverKit -UXNU_PLATFORM_ExclaveKit -UXNU_PLATFORM_ExclaveCore -UXNU_PLATFORM_iPhoneSimulator -UXNU_PLATFORM_iPhoneNanoSimulator -UXNU_PLATFORM_tvSimulator -UXNU_PLATFORM_AppleTVSimulator -UXNU_PLATFORM_WatchSimulator -UXNU_PLATFORM_XRSimulator -UXNU_PLATFORM_iPhoneOS -UXNU_PLATFORM_iPhoneOSNano -UXNU_PLATFORM_tvOS -UXNU_PLATFORM_AppleTVOS -UXNU_PLATFORM_Wa
+[1m                     INSTALLPY[m workload.py[m
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/kernel.development.sweet.dSYM/Contents/Resources/Python/lldbmacros/ ./pydir/
+Success: Checked ./pydir/recount.py.unifdef.7662.py. No syntax errors found.
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/unifdef -t -DXNU_PLATFORM_MacOSX  -UXNU_PLATFORM_DriverKit -UXNU_PLATFORM_ExclaveKit -UXNU_PLATFORM_ExclaveCore -UXNU_PLATFORM_iPhoneSimulator -UXNU_PLATFORM_iPhoneNanoSimulator -UXNU_PLATFORM_tvSimulator -UXNU_PLATFORM_AppleTVSimulator -UXNU_PLATFORM_WatchSimulator -UXNU_PLATFORM_XRSimulator -UXNU_PLATFORM_iPhoneOS -UXNU_PLATFORM_iPhoneOSNano -UXNU_PLATFORM_tvOS -UXNU_PLATFORM_AppleTVOS -UXNU_PLATFORM_Wa
+[1m                     INSTALLPY[m log.py[m
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/kernel.development.sweet.dSYM/Contents/Resources/Python/lldbmacros/ ./pydir/
+if [ -n "/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/kernel.development.sweet.dSYM/Contents/Resources/Python/lldbmacros/" ]; then /usr/bin/touch "/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/kernel.development.sweet.dSYM/Contents/Resources/Python/lldbmacros/"; fi
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/unifdef -t -DXNU_PLATFORM_MacOSX  -UXNU_PLATFORM_DriverKit -UXNU_PLATFORM_ExclaveKit -UXNU_PLATFORM_ExclaveCore -UXNU_PLATFORM_iPhoneSimulator -UXNU_PLATFORM_iPhoneNanoSimulator -UXNU_PLATFORM_tvSimulator -UXNU_PLATFORM_AppleTVSimulator -UXNU_PLATFORM_WatchSimulator -UXNU_PLATFORM_XRSimulator -UXNU_PLATFORM_iPhoneOS -UXNU_PLATFORM_iPhoneOSNano -UXNU_PLATFORM_tvOS -UXNU_PLATFORM_AppleTVOS -UXNU_PLATFORM_Wa
+Success: Checked ./pydir/refgrp.py.unifdef.7678.py. No syntax errors found.
+[1m                     INSTALLPY[m kext.py[m
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/kernel.development.sweet.dSYM/Contents/Resources/Python/lldbmacros/ ./pydir/
+if [ -n "/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/kernel.development.sweet.dSYM/Contents/Resources/Python/lldbmacros/" ]; then /usr/bin/touch "/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/kernel.development.sweet.dSYM/Contents/Resources/Python/lldbmacros/"; fi
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/unifdef -t -DXNU_PLATFORM_MacOSX  -UXNU_PLATFORM_DriverKit -UXNU_PLATFORM_ExclaveKit -UXNU_PLATFORM_ExclaveCore -UXNU_PLATFORM_iPhoneSimulator -UXNU_PLATFORM_iPhoneNanoSimulator -UXNU_PLATFORM_tvSimulator -UXNU_PLATFORM_AppleTVSimulator -UXNU_PLATFORM_WatchSimulator -UXNU_PLATFORM_XRSimulator -UXNU_PLATFORM_iPhoneOS -UXNU_PLATFORM_iPhoneOSNano -UXNU_PLATFORM_tvOS -UXNU_PLATFORM_AppleTVOS -UXNU_PLATFORM_Wa
+[1m                     INSTALLPY[m nvram.py[m
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/kernel.development.sweet.dSYM/Contents/Resources/Python/lldbmacros/ ./pydir/
+=== TAIL 25000 ===
+/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/san/coverage -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/coverage/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/coverage/ RELATIVE_SOURCE_PATH=./san/coverage TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/san OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET config_install_variant
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/IOSystemManagement.kext
+make -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/memory/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/memory/ RELATIVE_SOURCE_PATH=./san/memory TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/san OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET do_config_install_variant
+make -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/tools/lldbmacros/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/tools/lldbmacros/ RELATIVE_SOURCE_PATH=./tools/lldbmacros TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/tools OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET do_config_install_variant
+[1m                    INSTALLSYM[m [mkextplist System.kext/PlugIns/IOSystemManagement.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/config/System.kext/PlugIns/IOSystemManagement.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/IOSystemManagement.kext/Info.plist
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/BSDKernel.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/IOKit.kext
+[1m                    INSTALLSYM[m [mkextplist System.kext/PlugIns/BSDKernel.kext/Info.plist[m
+[1m                    INSTALLSYM[m [mkextplist System.kext/PlugIns/IOKit.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/config/System.kext/PlugIns/IOKit.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/IOKit.kext/Info.plist
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/config/System.kext/PlugIns/BSDKernel.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/BSDKernel.kext/Info.plist
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Libkern.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Mach.kext
+make -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/coverage/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/coverage/ RELATIVE_SOURCE_PATH=./san/coverage TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/san OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET do_config_install
+[1m                    INSTALLSYM[m [mkextplist System.kext/PlugIns/Libkern.kext/Info.plist[m
+[1m                    INSTALLSYM[m [mkextplist System.kext/PlugIns/Mach.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/config/System.kext/PlugIns/Mach.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Mach.kext/Info.plist
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/config/System.kext/PlugIns/Libkern.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Libkern.kext/Info.plist
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/MACFramework.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Unsupported.kext
+[1m                    INSTALLSYM[m [mkextplist System.kext/PlugIns/MACFramework.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/config/System.kext/PlugIns/MACFramework.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/MACFramework.kext/Info.plist
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Private.kext
+[1m                    INSTALLSYM[m [mkextplist System.kext/PlugIns/Unsupported.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/config/System.kext/PlugIns/Unsupported.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Unsupported.kext/Info.plist
+[1m                    INSTALLSYM[m [mkextplist System.kext/PlugIns/Private.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/config/System.kext/PlugIns/Private.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Private.kext/Info.plist
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/BSDKernel.kext
+make -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/ RELATIVE_SOURCE_PATH=./san TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/. OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET do_config_install_primary
+[1m                       INSTALL[m [msymbolset BSDKernel[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0755 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/BSDKernel.kext/BSDKernel /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/BSDKernel.kext/BSDKernel
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/IOKit.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Libkern.kext
+[1m                       INSTALL[m [msymbolset IOKit[m
+make -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/coverage/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/coverage/ RELATIVE_SOURCE_PATH=./san/coverage TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/san OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET do_config_install_variant
+make -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/tools/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/tools/ RELATIVE_SOURCE_PATH=./tools TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/. OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET do_config_install_variant
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0755 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/IOKit.kext/IOKit /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/IOKit.kext/IOKit
+[1m                       INSTALL[m [msymbolset Libkern[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0755 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Libkern.kext/Libkern /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Libkern.kext/Libkern
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Mach.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/MACFramework.kext
+[1m                    INSTALLSYM[m [msymbolset Kcov[m ([3mdevelopment[m)[m
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Kcov.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Unsupported.kext
+[1m                       INSTALL[m [msymbolset Mach[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0755 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Mach.kext/Mach /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Mach.kext/Mach
+[1m                       INSTALL[m [msymbolset MACFramework[m
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create `(echo /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/config/Kcov.symbolset | xargs -L 1 lipo -detailed_info) | awk '/is architecture/ {s[$6]=$3} END {for (a in s) {print s[a]}}'` -output /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Kcov.kext/Kcov 
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0755 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/MACFramework.kext/MACFramework /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/MACFramework.kext/MACFramework
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Private.kext
+[1m                       INSTALL[m [msymbolset Unsupported[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0755 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Unsupported.kext/Unsupported /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Unsupported.kext/Unsupported
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext
+[1m                       INSTALL[m [msymbolset Private[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0755 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Private.kext/Private /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Private.kext/Private
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Kcov.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Kasan.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Kcov.kext
+[1m                       INSTALL[m [mkextplist System.kext/Info.plist[m
+make -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/ RELATIVE_SOURCE_PATH=. TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/ OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET do_config_install_primary
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/Info.plist
+[1m                INSTALLVARIANT[m [msymbolset Kcov[m ([3mdevelopment[m)[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0755 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Kcov.kext/Kcov /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Kcov.kext/Kcov
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/Kcov.kext/Info.plist[m
+make -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/ RELATIVE_SOURCE_PATH=./san TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/. OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET do_config_install
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Kcov.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Kcov.kext/Info.plist
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/Kasan.kext/Info.plist[m
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/AppleNMI.kext
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Kasan.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Kasan.kext/Info.plist
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/ApplePlatformFamily.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/IONVRAMFamily.kext
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/AppleNMI.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/AppleNMI.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/AppleNMI.kext/Info.plist
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/ApplePlatformFamily.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/ApplePlatformFamily.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/ApplePlatformFamily.kext/Info.plist
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/IOSystemManagement.kext
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/IONVRAMFamily.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/IONVRAMFamily.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/IONVRAMFamily.kext/Info.plist
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/BSDKernel.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/IOKit.kext
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/IOSystemManagement.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/IOSystemManagement.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/IOSystemManagement.kext/Info.plist
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/BSDKernel.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/BSDKernel.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/BSDKernel.kext/Info.plist
+make -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/san/ RELATIVE_SOURCE_PATH=./san TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/. OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET do_config_install_variant
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/IOKit.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/IOKit.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/IOKit.kext/Info.plist
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Libkern.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Mach.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/MACFramework.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Unsupported.kext
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/Libkern.kext/Info.plist[m
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/Mach.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Mach.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Mach.kext/Info.plist
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/MACFramework.kext/Info.plist[m
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/Unsupported.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Unsupported.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Unsupported.kext/Info.plist
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/MACFramework.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/MACFramework.kext/Info.plist
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Libkern.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Libkern.kext/Info.plist
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Private.kext
+/bin/mkdir -p /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot//System/Library/Frameworks/Kernel.framework/Versions/A/Resources
+[1m                       INSTALL[m [mkextplist System.kext/PlugIns/Private.kext/Info.plist[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0644 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.sym/System.kext/PlugIns/Private.kext/Info.plist /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot/System/Library/Extensions/System.kext/PlugIns/Private.kext/Info.plist
+[1m                       INSTALL[m SupportedKPIs-all-archs.txt[m
+/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/SETUP/installfile/installfile -c -S -m 0444 /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/SupportedKPIs-all-archs.txt /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/fakeroot//System/Library/Frameworks/Kernel.framework/Versions/A/Resources/SupportedKPIs-all-archs.txt
+make -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/ RELATIVE_SOURCE_PATH=. TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/ OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET do_config_install_variant
+make -f /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/Makefile CURRENT_KERNEL_CONFIG=DEVELOPMENT CURRENT_ARCH_CONFIG=ARM64 CURRENT_MACHINE_CONFIG=SWEET CURRENT_BUILD_CONFIG=DEVELOPMENT^ARM64^SWEET SOURCE=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/xnu/ RELATIVE_SOURCE_PATH=. TARGET=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET/ OBJPATH=/Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/DEVELOPMENT_ARM64_SWEET do_config_install
+/usr/bin/touch /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/.mach_kernel.timestamp
+done building xnu
+/usr/bin/touch /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/dxb/build/xnu.obj/.symbolset.timestamp
+  🎉 XNU Build Done!
+total 89704
+drwxr-xr-x   5 runner  staff       160 Dec 18 05:30 .
+drwxr-xr-x  14 runner  staff       448 Dec 18 05:30 ..
+-rw-r--r--   1 runner  staff  24170714 Dec 18 05:30 build.log
+-rwxr-xr-x   1 runner  staff  21748160 Dec 18 05:30 kernel.development.sweet
+-rw-r--r--   1 runner  staff        91 Dec 18 05:30 SHA256SUMS
+3ca6f4a7de029e37c4471fa3afe84792f475e06c1b8fc28c2a1cd172c8dbeff8  out/build.log
+d997fcfcd2ad04f1c34be56bf32e65e6309397ed27619936810494dee81da063  out/kernel.development.sweet
+5a1526be74e8ece4716e098c270e2d5162ea7d449e21c3c5a1bb5f1e228699d5  out/SHA256SUMS
