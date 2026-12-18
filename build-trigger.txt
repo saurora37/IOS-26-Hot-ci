@@ -1,1 +1,1 @@
-trigger xnu-58 (0311-v1: MSW FIFO header byte swap, batched maxreturn+read, tx_retry no reset)
+trigger xnu-75 (0324: CPU present column scale 1125->1080, fixes display shift)
