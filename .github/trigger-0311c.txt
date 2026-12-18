@@ -1,1 +1,1 @@
-0320 mode89: INTF1 full timing+tearcheck staged A@180 B@480; trigger 2026-12-17T17:33Z
+0321 mode88: keep ABL tearcheck(0x180088) + fmt/flc/en/AR, B@480 trig=1+CTL kick, C@780 AR+kick; trigger 2026-12-17T18:42Z
