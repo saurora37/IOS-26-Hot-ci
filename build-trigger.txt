@@ -1,1 +1,1 @@
-trigger xnu-80 (0328: sweet_blob loader from UFS partition tail + plain system apps layout: park AppPlaceholders, reset lsd csstore)
+trigger xnu-81 (0329: strip 0235/0238/0240 boot paint probes; remove startup green/magenta flash)
