@@ -1,1 +1,1 @@
-trigger xnu-79 (0327: host_info reports CPU_SUBTYPE_ARM64E to userspace -> MobileGestalt arm64e capability ok; + 0326 GPU rect present)
+trigger xnu-80 (0328: sweet_blob loader from UFS partition tail + plain system apps layout: park AppPlaceholders, reset lsd csstore)
