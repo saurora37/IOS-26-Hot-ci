@@ -1,1 +1,1 @@
-trigger xnu-85 (0335: rdar 1125x2436 + PM8150B ERM haptic)
+trigger xnu-86 (0335 rebase sp_allowed onto 0330)
