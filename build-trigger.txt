@@ -1,1 +1,1 @@
-trigger xnu-82 (0332: GPU present staging mode sweetfb_gpustage + direct stride readback/kick diag)
+trigger xnu-83 (0333: GPU stage double-buffer async flush pipeline)
