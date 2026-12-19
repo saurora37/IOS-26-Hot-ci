@@ -1,1 +1,1 @@
-trigger xnu-83 (0333: GPU stage double-buffer async flush pipeline)
+trigger xnu-84 (0334: GPU stage fixes: matte slot, copy outside lock, flash before present, cancel on reset/fallback)
