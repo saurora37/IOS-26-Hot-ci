@@ -1,0 +1,369 @@
+=== DIAG MODE 0311d ===
+=== ERROR LINES ===
+1730:error: while searching for:
+1739:error: patch failed: bsd/dev/sweet_spmi.c:94
+1740:error: bsd/dev/sweet_spmi.c: patch does not apply
+=== LAST ERROR CONTEXT ===
+	case 2:
+		return peripheral == 0x10 || peripheral == 0x11 || peripheral == 0x12 ||
+		       peripheral == 0x13 || peripheral == 0x16 || peripheral == 0x24;
+	case 4:
+		return peripheral == 0x24;
+	case 5:
+
+error: patch failed: bsd/dev/sweet_spmi.c:94
+error: bsd/dev/sweet_spmi.c: patch does not apply
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+=== TAIL 25000 ===
+nu/patches-26/0196-sweet-fb-hands-off.sh.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 3471 (offset 490 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0197-sweet-fb-raphael-panel.sh.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 3774 (offset 793 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0198-sweet-fb-noop.sh.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4130 (offset 1149 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0199-sweet-fb-cmdfix.sh.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4218 (offset 1237 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0200-sweet-fb-push.sh.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4430 (offset 1449 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0201-sweet-fb-pushbisect.sh.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4430 (offset 1449 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0202-sweet-fb-gdsc.sh.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4430 (offset 1449 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0203-sweet-fb-rcg.sh.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4430 (offset 1449 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0204-sweet-fb-clkfix.sh.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4554 (offset 1472 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0205-sweet-fb-panel.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4633 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0206-sweet-fb-panel2.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4722 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0207-sweet-fb-dma-dcs.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4822 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0208-sweet-fb-dsi-reset.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4866 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0209-sweet-fb-dsi-cold.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 4929 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0210-sweet-fb-busy.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 5170 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0211-sweet-fb-cmdpacket.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 5232 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0212-sweet-fb-bufdma.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 5272 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0213-sweet-fb-clken.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 5325 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0214-sweet-fb-statusclr.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 5373 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0215-sweet-fb-escclk.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 5439 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0216-sweet-fb-trigprobe.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 5493 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0217-sweet-fb-smmu-pddiag.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 5529 (offset 1498 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0218-sweet-fb-pddiag.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 6703 (offset 5721 lines).
+Hunk #2 succeeded at 6787 (offset 5721 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0221-sweet-fb-autorefresh.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 6391 (offset 5703 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0222-sweet-fb-handover-probe.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 999 (offset 540 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0223-sweet-fb-dsi-ctrl-wr.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 1007 (offset 539 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0224-sweet-fb-dsi-base-sweep.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 1027 (offset 540 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0225-sweet-fb-dsi-map.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 1032 (offset 540 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0226-sweet-fb-phy-dump.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 1037 (offset 541 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0228-sweet-fb-twrp-cfg2.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 999 (offset 540 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0229-sweet-fb-dcs-probe.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 1018 (offset 515 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0230-sweet-fb-panel-on.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 1036 (offset 514 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0231-sweet-fb-dispcc-branch.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 1049 (offset 509 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0232-sweet-fb-byte-rcg.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 1057 (offset 507 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0233-sweet-fb-cc-force.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 1066 (offset 504 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0235-sweet-fb-top-probe.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 1172 (offset 716 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0238-sweet-fb-ml-io-map-fill.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 1203 (offset 701 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0240-sweet-fb-va-cross-check.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 6602 (offset 212 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0243-sweet-fb-delayed-present.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 7059 (offset 5758 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0248-sweet-fb-ascii-shot.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 7059 (offset 5758 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0249-sweet-fb-hex-shot.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 7062 (offset 5761 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0250-sweet-fb-late-hex-magenta.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 7061 (offset 5760 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0251-sweet-fb-paint2-green.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 7062 (offset 5761 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0252-sweet-fb-panel-counter.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 7062 (offset 5761 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0253-sweet-fb-aronly.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 7071 (offset 5763 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0256-sweet-fb-kick-on-flush.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 7071 (offset -29 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0257-sweet-fb-paint-forever-kick.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 7083 (offset 3 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0258-sweet-fb-who-scans.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0259-no-kick-paint-vig0.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0260-start-mixer-in-order.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0261-dual-paint-census.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0262-border-color-tick.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0264-border-white.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0266-panel-init-only.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0267-pinit-ungated.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0268-dsi-write-map.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0269-reg-script.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0270-dsi-fifo-tx.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0271-full-bringup.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0272-dma-fifo-watermark.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0273-wc-byteorder.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0274-clkout-eot.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0275-engine-gate.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0276-clk-force-on.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0277-phy-timing-decode.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0278-valid-verdict.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0279-lane-ctrl-hs-req.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0280-pll-stage-probe.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0281-phy-reset-order.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0282-phy-timings-dt.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0283-rearm-probe-matrix.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0284-long-packet-matrix.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0285-lpm-hs-fix.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 737 (offset 21 lines).
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0287-mipi-header-word.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0288-gran-write.patch
+Checking patch bsd/conf/files...
+Checking patch bsd/dev/raphael_touch.c...
+Checking patch bsd/dev/sweet_gpu.c...
+Checking patch bsd/dev/sweet_rpmh.c...
+Checking patch bsd/dev/sweet_spmi.c...
+Checking patch bsd/dev/sweet_spmi.h...
+Checking patch bsd/dev/sweet_ufs.c...
+Checking patch bsd/kern/bsd_init.c...
+Checking patch bsd/vfs/vfs_syscalls.c...
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Checking patch iokit/Kernel/arm/hid/SweetHID.cpp...
+Checking patch osfmk/kern/host.c...
+Applied patch bsd/conf/files cleanly.
+Applied patch bsd/dev/raphael_touch.c cleanly.
+Applied patch bsd/dev/sweet_gpu.c cleanly.
+Applied patch bsd/dev/sweet_rpmh.c cleanly.
+Applied patch bsd/dev/sweet_spmi.c cleanly.
+Applied patch bsd/dev/sweet_spmi.h cleanly.
+Applied patch bsd/dev/sweet_ufs.c cleanly.
+Applied patch bsd/kern/bsd_init.c cleanly.
+Applied patch bsd/vfs/vfs_syscalls.c cleanly.
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+Applied patch iokit/Kernel/arm/hid/SweetHID.cpp cleanly.
+Applied patch osfmk/kern/host.c cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0329-strip-boot-green-probes.patch
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0330-battery-fg-cpufreq-gpu-pool.patch
+Checking patch bsd/dev/sweet_cpufreq.c...
+Checking patch bsd/dev/sweet_gpu.c...
+Checking patch bsd/dev/sweet_spmi.c...
+Checking patch iokit/Kernel/arm/SweetBattery.cpp...
+Applied patch bsd/dev/sweet_cpufreq.c cleanly.
+Applied patch bsd/dev/sweet_gpu.c cleanly.
+Applied patch bsd/dev/sweet_spmi.c cleanly.
+Applied patch iokit/Kernel/arm/SweetBattery.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0331-gpu-present-diag-alwaysclean.patch
+Checking patch bsd/dev/sweet_gpu.c...
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Hunk #1 succeeded at 9121 (offset 8480 lines).
+Applied patch bsd/dev/sweet_gpu.c cleanly.
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0332-gpu-present-staging.patch
+Checking patch bsd/dev/sweet_gpu.c...
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch bsd/dev/sweet_gpu.c cleanly.
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0333-gpu-stage-pipeline.patch
+Checking patch bsd/dev/sweet_a6xx.h...
+Checking patch bsd/dev/sweet_gpu.c...
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch bsd/dev/sweet_a6xx.h cleanly.
+Applied patch bsd/dev/sweet_gpu.c cleanly.
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0334-stage-fixes.patch
+Checking patch bsd/dev/sweet_gpu.c...
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+Applied patch bsd/dev/sweet_gpu.c cleanly.
+Applied patch iokit/Kernel/arm/SweetFramebuffer.cpp cleanly.
+[35;01m ⇒ [39;49;00mApplying sweet patch: /Users/runner/work/IOS-26-Hot-ci/IOS-26-Hot-ci/xnu/patches-26/0335-rdar-pm8150b-haptic.patch
+Checking patch bsd/dev/sweet_spmi.c...
+error: while searching for:
+		       peripheral == 0x60;
+	case 2:
+		return peripheral == 0x10 || peripheral == 0x11 || peripheral == 0x12 ||
+		       peripheral == 0x13 || peripheral == 0x16 || peripheral == 0x24;
+	case 4:
+		return peripheral == 0x24;
+	case 5:
+
+error: patch failed: bsd/dev/sweet_spmi.c:94
+error: bsd/dev/sweet_spmi.c: patch does not apply
+Checking patch iokit/Kernel/arm/SweetFramebuffer.cpp...
+total 232
+drwxr-xr-x   4 runner  staff     128 Dec 19 13:30 .
+drwxr-xr-x  13 runner  staff     416 Dec 19 13:30 ..
+-rw-r--r--   1 runner  staff  118775 Dec 19 13:30 build.log
+-rw-r--r--   1 runner  staff       0 Dec 19 13:30 SHA256SUMS
+7013782d9b013ea742019034ba86da89e22e931305d5fc8b3481713319cf197c  out/build.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  out/SHA256SUMS
